@@ -1,86 +1,90 @@
-<h1 align="center">Hey, I'm Giannis 👋</h1>
+<h1 align="center">Hi, I'm Giannis 👋</h1>
 
 <p align="center">
-  <b>CS Student · Cybersecurity Specialization · Security-Minded Developer</b><br/>
-  <i>Mediterranean College Thessaloniki — University of Derby (UK)</i>
+  <b>Final-year Computer Science (Cyber Security) student · Thessaloniki, Greece</b><br/>
+  <i>University of Derby, delivered by Mediterranean College Thessaloniki · graduating 2027</i>
 </p>
 
 ---
 
-## 🧑‍💻 About Me
+## About me
 
-I'm a Computer Science student specializing in **Cybersecurity**, entering my final year before
-my thesis. Based in **Thessaloniki, Greece**.
+I'm in the final year of a Cyber Security degree and moving into offensive security,
+mainly **web application security testing**. I learn by doing: I break things in labs,
+write down what worked and what didn't, and publish my notes here.
 
-I sit at the intersection of development and security — I build full-stack web applications
-with security baked in from day one, and I understand how systems get attacked as well as
-how to defend them. I'm actively targeting roles in **IT Support**, **Web Development**,
-**SOC Analysis**, and **Penetration Testing**.
-
----
-
-## 🎯 Currently Focused On
-
-- 📡 Grinding toward my **CCNA** certification
-- 🔐 Completing my BSc thesis in Cybersecurity
-- 🛠️ Expanding VoltGuard CRM with new security features
-- 📚 Deepening knowledge in network security & threat analysis
+Before tech I spent ten years in hospitality, the last few as a shift supervisor.
+That taught me to stay calm under pressure, explain problems clearly and own the result.
 
 ---
 
-## 🛠️ Tech Stack
+## What I'm working on now
 
-**Backend**
-`Node.js` `Express.js` `PHP` `MongoDB` `MySQL` `MS SQL Server`
-
-**Frontend**
-`HTML` `CSS` `JavaScript`
-
-**DevOps & Tools**
-`Docker` `Git` `GitHub` `Render` `MongoDB Atlas` `Azure Lab Services`
-
-**Security**
-`Kali Linux` `Nmap` `Metasploit` `Wireshark`
-`SQL Injection` `Kerberos` `IPSec` `AES-256`
+- 🔍 **Web security:** working through the PortSwigger Web Security Academy with Burp Suite.
+  Notes and lab writeups in [security-notes](https://github.com/giannismar94/security-notes).
+- 🛡️ **Final-year project:** comparing Snort 3 and Suricata for network attack detection
+  in a virtualised SOC lab with Wazuh SIEM.
+- 📡 **Networking:** finishing the Cisco CCNA track.
 
 ---
 
-## 🚀 Featured Projects
+## Security work
 
-### 🔐 [VoltGuard CRM](https://github.com/giannismar94/voltguard-crm)
-> Full-stack CRM for Energy Advisors — Team Leader & Backend Developer
+### 📝 [security-notes](https://github.com/giannismar94/security-notes)
+My study notes and writeups, updated as I go.
+- SQL injection: hidden data, login bypass, and the full UNION attack chapter
+  (column count, text columns, reading other tables, concatenation)
+- Each writeup covers what I noticed, what I tried, the payload, and the fix
 
-- Node.js / Express / MongoDB · JWT auth · Brevo API · Stripe
-- Security overhaul v2.0.0: rate limiting, helmet, input sanitization, CSRF protection
-- Containerized with Docker · Deployed on Render + MongoDB Atlas
+### 🛡️ Snort 3 vs Suricata detection lab (final-year project)
+- Isolated VirtualBox lab: Kali Linux attacker, Metasploitable2 target, Ubuntu Server sensor
+- Ran eight attacks (Nmap scans, FTP brute force, vsftpd backdoor, Samba exploit,
+  SQL injection, SYN flood, ARP spoofing, EICAR) and captured a PCAP for each
+- Compiled Snort 3 from source, sent Suricata alerts to Wazuh, replayed the same PCAPs
+  through both engines
+- Snort with community rules caught three attacks that Suricata with ET Open missed;
+  now writing custom rules for the gaps
 
----
-
-### 🗂️ [SDMS — Secure Document Management System](https://github.com/giannismar94/SDMS-Final)
-> Academic project applying GoF design patterns with security at its core
-
-- GoF patterns: Singleton · Facade · Strategy · Factory · Observer
-- Passport.js authentication + AES-256 file encryption
-- Role-based access control · 22+ UML diagrams
-
----
-
-## 🔒 Security Experience
-
-- SQL injection penetration test on **Metasploitable 3** (Kali Linux / Metasploit / Azure Lab)
-- Network security assessment: **Kerberos**, **IPSec**, zone-by-zone protocol mapping
-- Secure app development: encryption, auth hardening, OWASP-aligned practices
+### 🎯 Penetration test (Ethical Hacking coursework)
+- Ubuntu server hosting OWASP Juice Shop, Mutillidae II and phpMyAdmin
+- Recon with Nmap, Nikto and curl; manual SQL injection (no sqlmap) for a login bypass
+  and data extraction; exposed phpMyAdmin with plaintext passwords
+- Report with findings mapped to MITRE ATT&CK and mitigation recommendations
 
 ---
 
-## 🎓 Education & Certifications
+## Tools and skills
 
-- 🎓 **BSc (Hons) Computer Science** — Cybersecurity · University of Derby *(Expected 2027)*
-- 📡 **CCNA** — *In Progress*
+**Security:** `Kali Linux` `Burp Suite` `Nmap` `Nikto` `Metasploit` `Hydra` `Hashcat`
+`Ettercap` `Wireshark` `Snort 3` `Suricata` `Wazuh` `MITRE ATT&CK`
+
+**Networking:** `TCP/IP` `Subnetting` `VLANs` `OSPF` `IPsec` `WireGuard`
+
+**Systems:** `Linux (Ubuntu Server, Kali)` `VirtualBox` `Git`
+
+**Programming:** `Python` · familiar with `JavaScript (Node.js, Express)` `SQL`
+`HTML/CSS` `Java` `C` `C++`
 
 ---
 
-## 📫 Connect
+## University projects
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-blue?style=flat&logo=linkedin)](https://github.com/giannismar94)
-[![Email](https://img.shields.io/badge/Email-grey?style=flat&logo=gmail)](giannismaroufidis94@gmail.com)
+- **[VoltGuard CRM](https://github.com/giannismar94/voltguard-crm)**: team leader of a five-person
+  university team; handled deployment on Render and kept the live service running.
+- **[SDMS](https://github.com/giannismar94/SDMS-Final)**: software engineering project, a
+  Node.js and MongoDB web app deployed on Render.
+
+---
+
+## Education and certifications
+
+- 🎓 **BSc (Hons) Computer Science (Cyber Security)**, University of Derby · expected 2027
+- 📡 **Cisco Networking Academy:** CCNA Introduction to Networks, CCNA Switching,
+  Routing and Wireless Essentials · full CCNA in progress
+
+---
+
+## Contact
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/giannis-maroufidis-5879503a7)
+[![Email](https://img.shields.io/badge/Email-555555?style=flat&logo=icloud&logoColor=white)](mailto:giannismaroufidis@icloud.com)
